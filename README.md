@@ -15,7 +15,7 @@ BackupVouch runs PostgreSQL backups on a schedule, restores each one into a thro
 
 **A backup only counts once it has been restored and checked.** A backup job that exits with code 0 proves very little: a truncated dump, a rotated credential or a missing table usually shows up during an incident. BackupVouch turns "we have backups" into "we restored last night's backup and these checks passed".
 
-> **Status: early (API `v1alpha1`).** The operator, the runner and the dashboard work in a kind cluster (`make demo`, `make e2e`). It has not been run in production, the API may still change, and no release has been published yet.
+> **Status: early (API `v1alpha1`).** The operator, the runner and the dashboard work in a kind cluster (`make demo`, `make e2e`). The first pre-release, v0.1.0 (signed images and `install.yaml`), is out. It was tested on a kind cluster with public sample databases and a synthetic 1 GB database, not on production data, and the API may still change. What a passing result does and does not prove is in [docs/KNOWN-LIMITATIONS.md](docs/KNOWN-LIMITATIONS.md).
 
 ## Quickstart
 
